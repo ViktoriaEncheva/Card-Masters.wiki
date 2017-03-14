@@ -1,0 +1,16 @@
+- New Game
+    - Pick the size of the deck
+    - Pick the heroes health points
+- Player x 2
+    - Name
+    - Pick a deck
+        - List of all cards
+        - (Number + Enter) x 10
+- Start Game
+    - Turn x ???
+        - Player X, press 1 to start your turn
+        - List of cards the player is holding
+        - Information about the field
+        - Choose an action (e.g. p- pick a card + the number of the card, a - attack, e - end of the turn, q - quit + Y/N)
+- Game over - the winner is X
+- Do you want to start a new game?
