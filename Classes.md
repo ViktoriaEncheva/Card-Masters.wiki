@@ -8,6 +8,10 @@
                     - Current mana points - resource used for playing cards
                     - Maximum mana points
                     - Deck - a specific amount of cards selected by the player before the game
+                    - draw() - a add one card from the player's deck to their hand
+                    - Hand - a collection of the cards in the hand (5 cards in the beginning of the game, and draw ONLY one 
+                      card at the start of each turn)
+                    - PrintHand() - print the information about each card in the hand
 
 - Card (abstract)
 
@@ -42,5 +46,3 @@
           - GetCard() - get a card from the deck
           - RemoveCard() - remove a card from the deck
           - Cards - a collection of the cards in the deck
-          - Hand - a collection of the cards in the hand (5 cards in the beginning of the game, and draw ONLY one card at the start of each turn)
-          - PrintHand() - print the information about each card in the hand
